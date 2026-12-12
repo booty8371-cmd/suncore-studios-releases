@@ -75,7 +75,7 @@ Most updates are around 140 MB. The large voice, dictation and picture tools are
 
 **Where are my chats saved?** On your PC, inside Suncore Studios. Use **save & restore** in the sidebar to back them up or move them to another PC.
 
-**How do I uninstall it?** Use Windows Settings → Apps → Installed apps. Ollama and its models are uninstalled separately.
+**How do I uninstall it?** Close Suncore Studios, then delete the folders `%LOCALAPPDATA%\Programs\Suncore Studios` and `%LOCALAPPDATA%\Suncore Studios`, and its Start menu shortcut. Ollama and its models are uninstalled separately from Windows Settings → Apps.
 
 ---
 
